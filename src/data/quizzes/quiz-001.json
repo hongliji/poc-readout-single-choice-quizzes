@@ -2,12 +2,12 @@
   "meta": {
     "lang": "zh-Hant",
     "setLabel": "Set 01",
-    "pageTitle": "龍騰英語高一上學期第七課字彙 (Set 01) — 單選題互動練習（共 21 題）",
-    "title": "龍騰英語高一上學期第七課字彙 (Set 01) — 單選題互動練習（共 21 題）",
-    "subtitle": "依單字表順序出題。點擊選項即可即時對答案與計分；作答前可點選「💡 提示」查看詞性與字義線索。",
+    "pageTitle": "龍騰英語高一上學期第八課字彙 (Set 01) — 單選題互動練習（共 21 題）",
+    "title": "龍騰英語高一上學期第八課字彙 (Set 01) — 單選題互動練習（共 21 題）",
+    "subtitle": "點擊選項即可即時對答案與計分；作答前可點選「💡 提示」查看詞性與字義線索。",
     "footer": "多作答、多練習，讓課文用到的英語單字加深印象。",
-    "category": "高一上學期",
-    "description": "龍騰英語高一上學期第七課字彙單選題互動練習 (Set 01，第 1–21 題)，依單字表順序出題，附詞性字義提示與詳解。"
+    "category": "龍騰英語高一上學期第八課字彙",
+    "description": "龍騰英語高一上學期第八課字彙，單選題互動練習 (Set 01，第 1–21 題)，附詞性字義提示與詳解。"
   },
   "ui": {
     "backToHome": "← 返回測驗總覽",
@@ -45,297 +45,297 @@
   "questions": [
     {
       "id": 1,
-      "target": "triumph",
-      "sentence": "After years of grueling training and setbacks, the young violinist finally achieved a major musical ______ on the international stage.",
+      "target": "familiar",
+      "sentence": "Walking into the neighborhood bakery felt comforting because the warm smell of freshly baked bread was so ______ to her.",
       "options": [
-        "triumph",
-        "concert",
-        "slum",
-        "pursuit"
+        "familiar",
+        "profitable",
+        "visible",
+        "clever"
       ],
       "answerIndex": 0,
-      "hint": "名詞「勝利、成功、成就」，指經歷長期努力與困難後取得的重大成功。",
-      "explanation": "句意為「經過多年艱苦訓練與挫折，這位年輕小提琴家終於在國際舞台上取得了重大的音樂成就（triumph）」。"
+      "hint": "形容詞「熟悉的」，常搭配介系詞 to 或 with（be familiar to/with...）。",
+      "explanation": "走進社區麵包店讓人感到安心，因為剛出爐麵包的溫暖香氣對她來說非常「熟悉（familiar）」。"
     },
     {
       "id": 2,
-      "target": "apply",
-      "sentence": "You need to ______ for the overseas exchange program before the end of this month if you want to join next semester.",
+      "target": "urge (n.)",
+      "sentence": "Seeing the bright red clearance sign, he felt a sudden ______ to buy a pair of sneakers he did not actually need.",
       "options": [
-        "encourage",
-        "apply",
-        "unload",
-        "screech"
+        "strategy",
+        "urge",
+        "impulse",
+        "beverage"
       ],
       "answerIndex": 1,
-      "hint": "動詞「申請」，常用搭配為 apply for + 申請項目。",
-      "explanation": "句中與介系詞 for 搭配表示「申請交換學生計畫」，應選動詞原形 apply。"
+      "hint": "名詞「衝動、強烈慾望」，受不定冠詞 a 與形容詞 sudden 修飾，常接不定詞 to V。",
+      "explanation": "看到鮮紅色的清倉標誌，他突然興起一股「衝動（urge，名詞）」，想買一雙其實不需要的運動鞋。"
     },
     {
       "id": 3,
-      "target": "application",
-      "sentence": "Please submit your completed ______ along with your high school transcript and two recommendation letters.",
+      "target": "urge (vt.)",
+      "sentence": "Consumer experts ______ shoppers to make a written grocery list before entering a supermarket so they avoid overspending.",
       "options": [
-        "applicant",
-        "determination",
-        "application",
-        "orchestra"
+        "profit",
+        "display",
+        "urge",
+        "trap"
       ],
       "answerIndex": 2,
-      "hint": "名詞「申請、申請書」，由動詞 apply 轉變而來，句中作 completed 的受詞。",
-      "explanation": "配合「成績單與推薦信一起繳交」，此處指填寫完成的「申請書（application）」，而非申請人（applicant）。"
+      "hint": "及物動詞「力勸、催促」，常見句型為 urge + 受詞 + to V。",
+      "explanation": "消保專家「力勸／建議（urge，及物動詞）」消費者進超市前先寫好購物清單，避免過度消費。"
     },
     {
       "id": 4,
-      "target": "applicant",
-      "sentence": "Every ______ must pass a short English oral interview before being invited to the final selection camp.",
+      "target": "strategy",
+      "sentence": "Placing daily essentials like milk and eggs at the very back of the store is a common marketing ______.",
       "options": [
-        "instrument",
-        "applicant",
-        "scream",
-        "faith"
+        "similarity",
+        "awareness",
+        "seating",
+        "strategy"
       ],
-      "answerIndex": 1,
-      "hint": "名詞「申請人」，指提出申請參加甄選的人。",
-      "explanation": "後方動詞為 must pass a short English oral interview（必須通過英語口試），主詞應為人，故選 applicant（申請人）。"
+      "answerIndex": 3,
+      "hint": "名詞「策略、計謀」，marketing strategy 意為「行銷策略」。",
+      "explanation": "把牛奶、雞蛋等日常必需品放在賣場最深處，是常見的行銷「策略（strategy）」。"
     },
     {
       "id": 5,
-      "target": "instrument",
-      "sentence": "Learning to play a musical ______, such as the cello or piano, requires daily patience and focus.",
+      "target": "visible",
+      "sentence": "The bright yellow price tags were clearly ______ from the entrance of the convenience store.",
       "options": [
-        "orchestra",
-        "slum",
-        "instrument",
-        "triumph"
+        "visible",
+        "eventual",
+        "similar",
+        "aware"
       ],
-      "answerIndex": 2,
-      "hint": "名詞「樂器；器具」，此處指大提琴或鋼琴等樂器。",
-      "explanation": "後方舉例 such as the cello or piano（例如大提琴或鋼琴），可知空格為 musical instrument（樂器）。"
+      "answerIndex": 0,
+      "hint": "形容詞「看得見的、明顯的」，置於 be 動詞 were 之後作主詞補語。",
+      "explanation": "亮黃色的價格標籤從便利商店入口處就清晰「可見（visible）」。"
     },
     {
       "id": 6,
-      "target": "somehow",
-      "sentence": "Although the heavy rain delayed the bus, we ______ managed to arrive at the train station just in time.",
+      "target": "purchase (vt.)",
+      "sentence": "Customers can now ______ movie tickets online and scan a QR code at the theater entrance.",
       "options": [
-        "barely",
-        "harmoniously",
-        "overseas",
-        "somehow"
+        "offer",
+        "purchase",
+        "profit",
+        "display"
       ],
-      "answerIndex": 3,
-      "hint": "副詞「不知怎地、設法」，表示在不利條件下仍成功做到某事。",
-      "explanation": "雖然大雨耽誤了公車，但我們「設法／不知怎地（somehow）」還是及時趕到車站。"
+      "answerIndex": 1,
+      "hint": "及物動詞「購買」，情態助動詞 can 之後用原形動詞。",
+      "explanation": "顧客現在可以在線上「購買（purchase，及物動詞）」電影票，並在影城入口掃描 QR code 入場。"
     },
     {
       "id": 7,
-      "target": "barely",
-      "sentence": "Because he stayed up until 3 a.m. reviewing notes, he could ______ keep his eyes open during the morning lecture.",
+      "target": "purchase (n.)",
+      "sentence": "Please keep your receipt in case you need to return or exchange your ______ within seven days.",
       "options": [
-        "barely",
-        "somehow",
-        "faithfully",
-        "harmoniously"
+        "customer",
+        "advantage",
+        "purchase",
+        "goodies"
       ],
-      "answerIndex": 0,
-      "hint": "副詞「幾乎不、勉強」，強調程度微弱（幾乎撐不住眼皮）。",
-      "explanation": "熬夜到凌晨三點，導致早上的課「幾乎（barely）」睜不開眼睛。"
+      "answerIndex": 2,
+      "hint": "名詞「購買物、採購」，受所有格 your 修飾，作 return or exchange 的受詞。",
+      "explanation": "請妥善保留收據，以防七天內需要退換所「購買的商品（purchase，名詞）」。"
     },
     {
       "id": 8,
-      "target": "bare",
-      "sentence": "They moved into the new apartment while the walls were still ______, without any paintings or shelves yet.",
+      "target": "profitable",
+      "sentence": "Selling freshly brewed coffee alongside pastries proved to be a highly ______ business model for the café.",
       "options": [
-        "dizzy",
-        "glaring",
-        "bare",
-        "faithful"
+        "eye-catching",
+        "familiar",
+        "aware",
+        "profitable"
       ],
-      "answerIndex": 2,
-      "hint": "形容詞「光禿禿的、空無一物的」，修飾尚未布置的牆面。",
-      "explanation": "後方補充 without any paintings or shelves yet（還沒有任何畫作或架子），說明牆面是「光禿禿的（bare）」。"
+      "answerIndex": 3,
+      "hint": "形容詞「有利潤的、賺錢的」，修飾後方名詞片語 business model。",
+      "explanation": "現煮咖啡搭配糕點銷售，對這家咖啡館而言是相當「有利潤的（profitable）」商業模式。"
     },
     {
       "id": 9,
-      "target": "invaluable",
-      "sentence": "Your detailed feedback on my research draft has been ______ in helping me fix weak arguments.",
+      "target": "profit (vt.)",
+      "sentence": "Small local shops can ______ from using social media to announce daily specials to nearby residents.",
       "options": [
-        "dizzy",
-        "invaluable",
-        "bare",
-        "glaring"
+        "profit",
+        "urge",
+        "trap",
+        "offer"
       ],
-      "answerIndex": 1,
-      "hint": "形容詞「極為寶貴的、無價的」，注意字首 in- 並非否定，而是表示高度價值。",
-      "explanation": "對研究草稿的詳細回饋對於修正薄弱論點「極為寶貴（invaluable）」。"
+      "answerIndex": 0,
+      "hint": "動詞「獲益、得利」，常搭配介系詞 from（profit from...）。",
+      "explanation": "小型在地店家可透過社群媒體向附近居民公告每日特餐，從中「獲益（profit，動詞）」。"
     },
     {
       "id": 10,
-      "target": "encouragement",
-      "sentence": "With constant ______ from her coach and classmates, she finally overcame her fear of speaking in public.",
+      "target": "profit (n.)",
+      "sentence": "After subtracting rent and ingredient costs, the bakery made a modest ______ in its first month.",
       "options": [
-        "encourage",
-        "discourage",
-        "encouragement",
-        "determination"
+        "strategy",
+        "profit",
+        "impulse",
+        "trap"
       ],
-      "answerIndex": 2,
-      "hint": "名詞「鼓勵」，置於介系詞 with 與形容詞 constant 之後。",
-      "explanation": "介系詞 with 與形容詞 constant 之後需接名詞，故選 encouragement（鼓勵）。"
+      "answerIndex": 1,
+      "hint": "名詞「利潤、收益」，make a profit 意為「賺取利潤」。",
+      "explanation": "扣除租金與食材成本後，這家麵包店在首月賺得了微薄的「利潤（profit，名詞）」。"
     },
     {
       "id": 11,
-      "target": "encourage",
-      "sentence": "Good teachers ______ students to ask questions rather than simply memorizing formulas.",
+      "target": "similarly",
+      "sentence": "Department stores play relaxing background music to slow shoppers down; ______, online shops use personalized recommendations to keep users browsing longer.",
       "options": [
-        "discourage",
-        "encourage",
-        "unload",
-        "scream"
+        "eventually",
+        "invitingly",
+        "similarly",
+        "clever"
       ],
-      "answerIndex": 1,
-      "hint": "動詞「鼓勵」，常見句型為 encourage + 受詞 + to V。",
-      "explanation": "好老師會「鼓勵（encourage）」學生發問，而不是死背公式。"
+      "answerIndex": 2,
+      "hint": "副詞「同樣地、類似地」，置於分號後修飾整個子句，連接前後兩個類似的行銷做法。",
+      "explanation": "百貨公司播放舒緩背景音樂放慢顧客腳步；「同樣地（similarly）」，網購平台則用個人化推薦讓使用者逛更久。"
     },
     {
       "id": 12,
-      "target": "discourage",
-      "sentence": "Harsh criticism from adults can easily ______ teenagers from trying unfamiliar activities.",
+      "target": "similar",
+      "sentence": "The two smartphone models look almost ______ on the outside, but their camera sensors are quite different.",
       "options": [
-        "encourage",
-        "determine",
-        "pursue",
-        "discourage"
+        "visible",
+        "profitable",
+        "eventual",
+        "similar"
       ],
       "answerIndex": 3,
-      "hint": "動詞「使泄氣、阻止」，常見搭配為 discourage + 受詞 + from + V-ing。",
-      "explanation": "句型 discourage sb. from V-ing 表示「阻止某人做某事／使某人打退堂鼓」，符合「嚴厲批評容易讓青少年不敢嘗試新事物」。"
+      "hint": "形容詞「相似的」，用於連綴動詞 look 之後。",
+      "explanation": "這兩款智慧型手機外觀看起來幾乎「相似（similar）」，但相機感光元件卻大不相同。"
     },
     {
       "id": 13,
-      "target": "concert",
-      "sentence": "Thousands of fans gathered in the stadium early to get a good view of the outdoor ______ tonight.",
+      "target": "similarity",
+      "sentence": "There is a striking ______ between the layout of modern supermarkets and the design of popular shopping apps.",
       "options": [
-        "concert",
-        "slum",
-        "applicant",
-        "faith"
+        "similarity",
+        "awareness",
+        "advantage",
+        "beverage"
       ],
       "answerIndex": 0,
-      "hint": "名詞「演唱會、音樂會」，由定冠詞 the 與形容詞 outdoor 修飾。",
-      "explanation": "數千名歌迷提早聚集在體育場，為了看今晚的戶外「演唱會（concert）」。"
+      "hint": "名詞「相似之處、類似性」，置於不定冠詞 a 與形容詞 striking 之後。",
+      "explanation": "現代超市的動線配置與熱門購物 App 的設計之間存在顯著的「相似之處（similarity）」。"
     },
     {
       "id": 14,
-      "target": "receive",
-      "sentence": "Did you ______ the email confirming the time and room number for tomorrow's workshop?",
+      "target": "aim (vt.)",
+      "sentence": "The new loyalty program ______ to reward repeat buyers with points that can be redeemed for free drinks.",
       "options": [
-        "unload",
-        "receive",
-        "screech",
-        "dazzle"
+        "purchases",
+        "aims",
+        "displays",
+        "offers"
       ],
       "answerIndex": 1,
-      "hint": "動詞「收到」，助動詞 Did 之後用原形動詞。",
-      "explanation": "句意為「你有『收到（receive）』確認明天工作坊時間與教室號碼的電子郵件嗎？」。"
+      "hint": "及物動詞「旨在、打算」，主詞為單數名詞 program，常用句型 aim to V（注意第三人稱單數變化 aims）。",
+      "explanation": "新的會員忠誠計畫「旨在（aims，及物動詞第三人稱單數）」以可兌換免費飲品的點數回饋回頭客。"
     },
     {
       "id": 15,
-      "target": "dazzle",
-      "sentence": "The bright stage lights and fast choreography seemed to ______ the audience from the very first song.",
+      "target": "aim (n.)",
+      "sentence": "The main ______ of placing snacks near the checkout counter is to encourage last-minute additions to the basket.",
       "options": [
-        "unload",
-        "discourage",
-        "dazzle",
-        "scream"
+        "customer",
+        "aim",
+        "seating",
+        "cash register"
       ],
-      "answerIndex": 2,
-      "hint": "動詞「使目眩、使讚嘆」，不定詞 to 之後用原形動詞。",
-      "explanation": "耀眼的舞台燈光與流暢編舞從第一首歌就讓觀眾「目眩神迷、讚嘆不已（dazzle）」。"
+      "answerIndex": 1,
+      "hint": "名詞「目的、目標」，受定冠詞 The 與形容詞 main 修飾。",
+      "explanation": "把零食放在結帳櫃檯旁的主要「目的（aim，名詞）」，是鼓勵顧客在最後一刻順手加購。"
     },
     {
       "id": 16,
-      "target": "potential (n.)",
-      "sentence": "Every student has hidden ______ waiting to be discovered through effort and curiosity.",
+      "target": "impulse",
+      "sentence": "Buying a pack of gum while waiting to pay is a classic example of an ______ buy.",
       "options": [
-        "potential",
-        "scream",
-        "slum",
-        "concert"
+        "offer",
+        "strategy",
+        "impulse",
+        "profit"
       ],
-      "answerIndex": 0,
-      "hint": "名詞「潛力、潛能」，形容詞 hidden 修飾名詞 potential。",
-      "explanation": "每個學生都有隱藏的「潛力（potential，名詞）」，等待透過努力與好奇心去發掘。"
+      "answerIndex": 2,
+      "hint": "名詞「衝動」，impulse buy / impulse buying 意為「衝動性購物」。",
+      "explanation": "排隊結帳時順手買一包口香糖，是「衝動性（impulse）」購物的典型例子。"
     },
     {
       "id": 17,
-      "target": "potential (adj.)",
-      "sentence": "Renewable solar energy has ______ benefits for reducing carbon emissions in sunny regions.",
+      "target": "display (vt.)",
+      "sentence": "Bookstores often ______ bestselling novels on tables right inside the front door to catch readers' attention.",
       "options": [
-        "dizzy",
-        "bare",
-        "faithful",
-        "potential"
+        "urge",
+        "profit",
+        "trap",
+        "display"
       ],
       "answerIndex": 3,
-      "hint": "形容詞「潛在的」，修飾後方名詞 benefits。",
-      "explanation": "此處修飾名詞 benefits，表示再生太陽能具有「潛在的（potential，形容詞）」益處。"
+      "hint": "及物動詞「陳列、展示」，主詞為複數名詞 Bookstores，用原形動詞。",
+      "explanation": "書店常在正門內的桌子上「陳列（display，及物動詞）」暢銷小說，吸引讀者目光。"
     },
     {
       "id": 18,
-      "target": "scream (n.)",
-      "sentence": "A sudden ______ echoed down the hallway when the lights went out during the storm.",
+      "target": "display (n.)",
+      "sentence": "The colorful window ______ featuring winter coats and scarves made many passersby stop and look inside.",
       "options": [
-        "triumph",
-        "scream",
-        "pursuit",
-        "faith"
+        "display",
+        "similarity",
+        "advantage",
+        "trap"
       ],
-      "answerIndex": 1,
-      "hint": "名詞「尖叫聲」，由不定冠詞 A 與形容詞 sudden 修飾。",
-      "explanation": "暴風雨停電時，一聲突然的「尖叫聲（scream，名詞）」在走廊上迴盪。"
+      "answerIndex": 0,
+      "hint": "名詞「陳列、展示品」，window display 意為「櫥窗展示」。",
+      "explanation": "以冬季大衣與圍巾為主題的彩色「櫥窗展示（display，名詞）」，讓許多路人停下腳步往裡看。"
     },
     {
       "id": 19,
-      "target": "scream (vi.)",
-      "sentence": "Fans began to ______ with excitement as the singer stepped onto the stage.",
+      "target": "offer (n.)",
+      "sentence": "The supermarket is running a special weekend ______ where shoppers get a second box of cereal for half price.",
       "options": [
-        "unload",
-        "determine",
-        "scream",
-        "apply"
+        "impulse",
+        "offer",
+        "customer",
+        "beverage"
       ],
-      "answerIndex": 2,
-      "hint": "不及物動詞「尖叫」，不定詞 to 之後用原形動詞。",
-      "explanation": "歌手走上舞台時，歌迷興奮地開始「尖叫（scream，不及物動詞）」。"
+      "answerIndex": 1,
+      "hint": "名詞「特價優惠、提議」，special offer 意為「特惠活動」。",
+      "explanation": "超市正在推出週末特別「優惠（offer，名詞）」，第二盒穀片享半價。"
     },
     {
       "id": 20,
-      "target": "dizzy",
-      "sentence": "Standing on the glass skywalk made her feel a little ______ as she looked straight down.",
+      "target": "offer (vt.)",
+      "sentence": "Many clothing brands ______ free shipping when your total order exceeds a certain amount.",
       "options": [
-        "dizzy",
-        "faithful",
-        "invaluable",
-        "bare"
+        "purchase",
+        "offer",
+        "profit",
+        "urge"
       ],
-      "answerIndex": 0,
-      "hint": "形容詞「頭暈的、暈眩的」，用於 feel + 形容詞 結構。",
-      "explanation": "站在玻璃天空步道往下直看讓她覺得有點「頭暈（dizzy）」。"
+      "answerIndex": 1,
+      "hint": "及物動詞「提供」，主詞為複數名詞 brands，用原形動詞。",
+      "explanation": "許多服飾品牌在訂單總金額超過一定門檻時「提供（offer，及物動詞）」免運費。"
     },
     {
       "id": 21,
-      "target": "overseas (adv.)",
-      "sentence": "Many graduates decide to study ______ to experience different cultures and teaching methods.",
+      "target": "customer",
+      "sentence": "Every ______ who spends over five hundred dollars today will receive a reusable shopping bag.",
       "options": [
-        "barely",
-        "somehow",
-        "overseas",
-        "harmoniously"
+        "goodies",
+        "seating",
+        "customer",
+        "cash register"
       ],
       "answerIndex": 2,
-      "hint": "副詞「在海外、往國外」，修飾動詞 study，表示地點／方向。",
-      "explanation": "study overseas 為常見搭配，overseas 在此作副詞「在海外、出國」。"
+      "hint": "名詞「顧客、消費者」，置於 Every 之後，用單數。",
+      "explanation": "今天消費滿五百元以上的每一位「顧客（customer）」，都可獲贈可重複使用的購物袋。"
     }
   ]
 }

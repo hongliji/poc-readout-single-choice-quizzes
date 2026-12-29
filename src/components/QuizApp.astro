@@ -626,6 +626,51 @@ const serializedQuizPayload = JSON.stringify({
       text-decoration-color: #ca8a04;
     }
 
+    .readout-translation {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      margin-top: 0;
+      transition: grid-template-rows 0.28s ease, opacity 0.24s ease, margin-top 0.28s ease;
+    }
+
+    .readout-translation.visible {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      margin-top: 10px;
+    }
+
+    .readout-translation-inner {
+      overflow: hidden;
+    }
+
+    .readout-translation-content {
+      padding-top: 9px;
+      border-top: 1px dashed #bfdbfe;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 0.94rem;
+      line-height: 1.6;
+      color: #334155;
+    }
+
+    .readout-translation-label {
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #1d4ed8;
+      background: #dbeafe;
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+
+    .readout-translation-text {
+      color: #334155;
+    }
+
     @media (max-width: 600px) {
       .voice-select {
         max-width: 100%;
@@ -638,6 +683,7 @@ const serializedQuizPayload = JSON.stringify({
 
     @media (prefers-reduced-motion: reduce) {
       .readout-expand,
+      .readout-translation,
       .readout-word,
       .readout-box {
         transition: none;
@@ -890,6 +936,7 @@ const serializedQuizPayload = JSON.stringify({
         answers: {},
         hintsOpen: {},
         readoutOpen: {},
+        readoutTranslationVisible: {},
         allHintsOpen: false,
         filterWrongOnly: false,
         selectedVoiceURI: "",
@@ -1086,6 +1133,14 @@ const serializedQuizPayload = JSON.stringify({
         }
       }
 
+      function setReadoutTranslationVisible(qid, visible) {
+        state.readoutTranslationVisible[qid] = Boolean(visible);
+        const el = document.getElementById(`readout-translation-${qid}`);
+        if (!el) return;
+        el.classList.toggle("visible", Boolean(visible));
+        el.setAttribute("aria-hidden", visible ? "false" : "true");
+      }
+
       function stopReadOut() {
         speechSessionId++;
         clearFallbackTimer();
@@ -1187,8 +1242,10 @@ const serializedQuizPayload = JSON.stringify({
         if (!info) return;
 
         stopReadOut();
+        setReadoutTranslationVisible(qid, false);
 
         if (!speechSupported) {
+          setReadoutTranslationVisible(qid, true);
           return;
         }
 
@@ -1258,7 +1315,7 @@ const serializedQuizPayload = JSON.stringify({
           }
         };
 
-        const handleFinish = () => {
+        const handleFinish = (completed) => {
           if (currentSession !== speechSessionId) return;
           clearFallbackTimer();
           activeSpeech.qid = null;
@@ -1266,10 +1323,13 @@ const serializedQuizPayload = JSON.stringify({
           activeUtterance = null;
           clearWordHighlights(qid);
           updateQuestionSpeakingUI(qid, false);
+          if (completed && state.readoutOpen[qid]) {
+            setReadoutTranslationVisible(qid, true);
+          }
         };
 
-        utterance.onend = handleFinish;
-        utterance.onerror = handleFinish;
+        utterance.onend = () => handleFinish(true);
+        utterance.onerror = () => handleFinish(false);
 
         try {
           if (window.speechSynthesis.paused) {
@@ -1277,7 +1337,7 @@ const serializedQuizPayload = JSON.stringify({
           }
           window.speechSynthesis.speak(utterance);
         } catch {
-          handleFinish();
+          handleFinish(false);
         }
       }
 
@@ -1442,6 +1502,7 @@ const serializedQuizPayload = JSON.stringify({
           const isWrong = isAnswered && selected !== q.answerIndex;
           const hintVisible = state.allHintsOpen || Boolean(state.hintsOpen[q.id]);
           const readoutVisible = Boolean(state.readoutOpen[q.id]);
+          const translationVisible = Boolean(state.readoutTranslationVisible[q.id]);
           const isSpeakingThis = activeSpeech.qid === q.id;
 
           const card = document.createElement("section");
@@ -1501,6 +1562,23 @@ const serializedQuizPayload = JSON.stringify({
 
           const qNumText = formatText(UI.questionNumberFormat, { id: q.id });
           const readoutSentenceHtml = renderReadoutSentenceHtml(q.id);
+          const translationText =
+            typeof q.translation === "string" ? q.translation.trim() : "";
+          const readoutTranslationHtml = translationText
+            ? `
+                    <div
+                      class="readout-translation ${translationVisible ? "visible" : ""}"
+                      id="readout-translation-${q.id}"
+                      aria-hidden="${translationVisible ? "false" : "true"}"
+                    >
+                      <div class="readout-translation-inner">
+                        <div class="readout-translation-content">
+                          <span class="readout-translation-label">${escapeHtml(UI.readOutTranslationLabel || "中文翻譯")}</span>
+                          <span class="readout-translation-text">${escapeHtml(translationText)}</span>
+                        </div>
+                      </div>
+                    </div>`
+            : "";
 
           card.innerHTML = `
             <div class="q-header">
@@ -1546,7 +1624,7 @@ const serializedQuizPayload = JSON.stringify({
                         aria-label="${escapeHtml(UI.closeReadOutBtn)}"
                       >✕</button>
                     </div>
-                    <p class="readout-sentence" id="readout-sentence-${q.id}">${readoutSentenceHtml}</p>
+                    <p class="readout-sentence" id="readout-sentence-${q.id}">${readoutSentenceHtml}</p>${readoutTranslationHtml}
                   </div>
                 </div>
               </div>
@@ -1667,6 +1745,7 @@ const serializedQuizPayload = JSON.stringify({
             stopReadOut();
           }
           state.readoutOpen[qid] = false;
+          setReadoutTranslationVisible(qid, false);
           const expandEl = document.getElementById(`readout-expand-${qid}`);
           if (expandEl) {
             expandEl.classList.remove("visible");
@@ -1721,6 +1800,7 @@ const serializedQuizPayload = JSON.stringify({
         state.answers = {};
         state.hintsOpen = {};
         state.readoutOpen = {};
+        state.readoutTranslationVisible = {};
         state.allHintsOpen = false;
         state.filterWrongOnly = false;
         toggleAllHintsBtn.textContent = UI.showAllHintsBtn;

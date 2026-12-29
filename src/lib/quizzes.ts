@@ -6,6 +6,7 @@ export interface QuizQuestion {
   answerIndex: number;
   hint: string;
   explanation: string;
+  translation?: string;
 }
 
 export interface QuizMeta {
@@ -50,6 +51,7 @@ export interface QuizUI {
   stopReadOutBtn: string;
   closeReadOutBtn: string;
   readOutCompleteLabel: string;
+  readOutTranslationLabel: string;
   speechControlsLabel: string;
   voiceLabel: string;
   speedLabel: string;
@@ -113,6 +115,7 @@ export const DEFAULT_UI: QuizUI = {
   stopReadOutBtn: '⏹ Stop',
   closeReadOutBtn: '收合完整例句',
   readOutCompleteLabel: '完整例句',
+  readOutTranslationLabel: '中文翻譯',
   speechControlsLabel: '朗讀語音與語速設定',
   voiceLabel: 'Voice',
   speedLabel: 'Speed',
